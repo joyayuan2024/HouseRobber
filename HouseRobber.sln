@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HouseRobber", "HouseRobber.csproj", "{53D36CD4-32D8-4BD1-9F66-8028853AF51C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53D36CD4-32D8-4BD1-9F66-8028853AF51C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53D36CD4-32D8-4BD1-9F66-8028853AF51C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53D36CD4-32D8-4BD1-9F66-8028853AF51C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53D36CD4-32D8-4BD1-9F66-8028853AF51C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4FFDE828-89E0-4CE4-9B0E-FFE1A4AD1ACC}
+	EndGlobalSection
+EndGlobal
